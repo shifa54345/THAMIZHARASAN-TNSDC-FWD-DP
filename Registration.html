@@ -1,0 +1,172 @@
+<html>
+<head>
+<title>Sample Registration Form with Javascript Validations</title>
+
+<!-- Link to external JavaScript file -->
+    <script src="script1.js"></script>
+
+</head>
+<body bgcolor="pink">
+<form name="frm" method="get" action="success.html">
+<table width="590" align="center" cellpadding="1" cellspacing="1">
+<tr>
+<td colspan="3" bgcolor="#2267c6" height=40px style="text-align:center;">REGISTRATION FORM</td>
+</tr>
+<tr>
+<td colsspan="3" height=20px><font color=red>*</font> Indicates Required Field</td>
+</tr><br><br>
+<tr>
+<td>Name<font color="red">*</font>
+</td>
+<td align="center">
+</td>
+<td>
+<input type="text" name="user" title="Name" id="txtUser" onKeyUp="charchk(this)">
+</td>
+</tr>
+
+ 
+<tr>
+<td height="5px"></td>
+</tr>
+<tr>
+<td>Age<font color="red">*</font>
+</td>
+<td align="center">
+</td>
+<td>
+<select size="1" name="age" style="width:50%;">
+<option value="">---PleaseSelect--</option>
+<option value="20">20</option>
+<option value="21">21</option>
+<option value="22">22</option>
+<option value="23">23</option>
+<option value="24">24</option>
+<option value="25">25</option>
+<option value="26">26</option>
+<option value="27">27</option>
+</select>
+</td>
+</tr>
+<tr>
+<td height="5px;"></td>
+</tr>
+<tr>
+<td>Gender<font color="red">*</font>
+</td>
+<td align="center"></td>
+<td>
+<input type="radio" name="s1" value="Yes">Male
+<input type="radio" name="s1" value="No">Female
+</td>
+</tr>
+<tr>
+<td height=5px></td>
+</tr>
+<tr>
+<td height=5px></td>
+</tr>
+<tr>
+<td>Email<font color="red">*</font>
+</td>
+<td align="center">:</td>
+<td>
+<input type="email" name="email" title="Email">
+</td>
+</tr>
+
+ 
+<tr>
+<td height=5px></td>
+</tr>
+<tr>
+<td class="headsubtitle">Password<font color="red">*</font>
+</td>
+<td align="center"></td>
+<td>
+<input type="password" name="pass" title="password">
+</td>
+</tr>
+<tr>
+<td style="height:5px"></td>
+</tr>
+<tr>
+<td>ContactNumber<fontcolor="red">*</font>
+</td>
+<td align="center"></td>
+<td>
+<input type="text" name="phone" title="Phone" onKeyUp="Numchk(this)">
+</td>
+</tr>
+<tr>
+<td>ContactAddress<fontcolor="red ">*</font>
+</td>
+<td align="center" valign="middle"></td>
+<td>
+<textarea rows="2" cols="35" name="address" style=" width:53%;"></textarea>
+</td>
+</tr>
+<tr>
+<td>City/Town<font color="red">*</font>
+</td>
+<td align="center"></td>
+<td>
+<input type="text" name="city" title="city" onKeyUp="charchk(this)">
+</td>
+</tr>
+<tr>
+<td height=5px></td>
+</tr>
+<tr>
+<td>State<fontcolor="red">*</font>
+</td>
+<tdalign="center"></td>
+<td>
+<input type="text" name="state" title="state" onKeyUp="charchk(this)">
+</td>
+</tr>
+
+ 
+<tr>
+<td height=5px></td>
+</tr>
+<tr>
+<td>Country<font color="red">*</font>
+</td>
+</td>
+<td align="center"></td>
+<td>
+<select size="1" name="country" style="width: 53%;">
+<option value="">---PleaseSelect--</option>
+<option value="Australia">Australia</option>
+<option value="india">india</option>
+<option value="italy">italy</option>
+<option value="ireland">ireland</option>
+</select>
+</td>
+</tr>
+<tr>
+<td>
+<input type="checkbox" name="agree">I agree terms and conditions
+</td>
+<tr>
+</tr>
+<tr>
+<td align="center" colspan="3">
+<input type="submit" name="add" value="Submit" onClick="returnvalidate();">
+<input type="reset" name="reset" value="Clear">
+</td>
+</tr>
+<tr>
+<td height=10px></td>
+</tr>
+<tr>
+<td id="footer" name= "footers" colspan=3 bgcolor=#22067c6 align=right></td>
+</tr>
+</table>
+</form>
+</body>
+<script>
+document.getElementById("footer").innerHTML="CurrentDate&Time"+new Date().toLocaleString();
+</script>
+</html>
